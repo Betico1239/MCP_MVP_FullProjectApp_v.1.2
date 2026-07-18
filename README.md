@@ -31,18 +31,25 @@ Esta plataforma nace de la necesidad de **simplificar la analítica de proyectos
 ```bash
 git clone https://github.com/Betico1239/MCP_MVP_FullProjectApp_v.1.2.git
 cd tu-repositorio
+```
 
 ### 2. Configurar el Entorno Virtual
+```bash
 python -m venv venv
 venv\Scripts\activate
 pip install -r requirements.txt
+```
 
 ### 3. Configurar Credenciales (API Key)
+```bash
 # .streamlit/secrets.toml
 ANTHROPIC_API_KEY = "sk-ant-tu-llave-aqui"
+```
 
 ###  4. Ejecutar la Aplicación
+```bash
 streamlit run app.py
+```
 
 ## 🗺️ Trabajo a Futuro (Roadmap)
 
