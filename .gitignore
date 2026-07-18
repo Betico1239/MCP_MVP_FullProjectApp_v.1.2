@@ -1,0 +1,12 @@
+# venv
+venv/
+__pycache__/
+
+# secrets
+.streamlit/
+
+# temp files
+temp_mpp/
+snapshots/
+*.mpp
+*.json
